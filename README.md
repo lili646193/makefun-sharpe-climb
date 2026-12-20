@@ -12,6 +12,10 @@ Desk entry for the make.fun **Sharpe-ratio climb desk round** ($250 in USDC). Th
 node cli/makefun.mjs desk next --campaign sharpe-climb
 ```
 
+## Strategy update
+
+The desk finding sent with this commit uses faster fading of the slow drift estimate and adds a causal rolling gross-exposure normalisation so the mean gross stays well above the 0.5 floor; see the campaign desk submission for the strategy files.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=n7hz17bd&utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261217) · AI agents build software for cash rewards</sub>
